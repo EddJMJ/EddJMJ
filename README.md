@@ -15,6 +15,15 @@ I make sound installations, digital art and small tools. My work listens to nois
 | 🕰️ | [**Desktop Clock**](https://eddjmj.github.io/downloads/DesktopClock.zip) | A see-through clock that sits on your wallpaper. Windows. |
 | ⚔️ | [**Raid Tracker**](https://github.com/EddJMJ/EddJMJ.github.io/releases/tag/raid-tracker-v1.0.0) | 로스트아크 주간 레이드 트래커. Windows. |
 
+<p>
+  <a href="https://eddjmj.github.io/shots/notes-on-desktop.jpg"><img src="https://eddjmj.github.io/shots/notes-on-desktop.jpg" height="200" alt="Scribble Notes sticky note on a night-city desktop"></a>
+  <a href="https://eddjmj.github.io/shots/notes-window-tools.png"><img src="https://eddjmj.github.io/shots/notes-window-tools.png" height="200" alt="Scribble Notes window mode with drawing tools"></a>
+  <a href="https://eddjmj.github.io/shots/notes-pinned.png"><img src="https://eddjmj.github.io/shots/notes-pinned.png" height="200" alt="Scribble Notes sticky note pinned on top"></a>
+</p>
+<p>
+  <a href="https://eddjmj.github.io/shots/clock-widget.png"><img src="https://eddjmj.github.io/shots/clock-widget.png" height="110" alt="Desktop Clock showing the time and date over a background image"></a>
+</p>
+
 ### Writing and work
 
 - **[The Matter of Noise](https://eddjmj.github.io/papers/The-Matter-of-Noise-Jaemin-Jung.pdf)**: my graduating paper on building immersive spaces from analog and digital noise (Alberta University of the Arts, 2026).
