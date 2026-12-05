@@ -1,8 +1,8 @@
 <a href="https://eddjmj.github.io/"><img src="assets/banner.svg" width="100%" alt="Eddie JM J — media fine artist, game graphic designer, 3D and 2D designer"></a>
 
-I make sound installations, digital art and small tools. My work listens to noise: the hiss, static and distortion that machines make when they fail, and what people feel standing in a room full of it.
+I make sound installations, digital art and small tools. My work listens to noise: the hiss, static and distortion that machines make when they fail, and what people feel standing in a room full of it, and some side project for myself
 
-소리 설치, 디지털 아트, 그리고 작은 도구들을 만듭니다. 기계가 실패할 때 생기는 노이즈를 재료로 작업합니다.
+소리 설치, 디지털 아트, 그리고 작은 도구들을 만듭니다. 기계가 실패할 때 생기는 노이즈를 재료로 작업합니다, 그리고 나를 위한 프로젝트들 만들기.
 
 **Website:** [eddjmj.github.io](https://eddjmj.github.io/)
 
