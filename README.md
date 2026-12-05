@@ -8,12 +8,32 @@ I make sound installations, digital art and small tools. My work listens to nois
 
 ### Things to try
 
-| | | |
-|---|---|---|
-| 🍾 | [**Glass Bottle Granular Synth**](https://eddjmj.github.io/glass-synth/) | Record a glass bottle and play it back as a cloud of tuned grains. Runs in your browser. |
-| ✏️ | [**Scribble Notes**](https://github.com/EddJMJ/EddJMJ.github.io/releases/tag/scribble-notes-v1.0.0) | Notes you can type and draw on, as a window, sticky note or side panel. Windows. |
-| 🕰️ | [**Desktop Clock**](https://eddjmj.github.io/downloads/DesktopClock.zip) | A see-through clock that sits on your wallpaper. Windows. |
-| ⚔️ | [**Raid Tracker**](https://github.com/EddJMJ/EddJMJ.github.io/releases/tag/raid-tracker-v1.0.0) | 로스트아크 주간 레이드 트래커. Windows. |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://eddjmj.github.io/glass-synth/"><img src="https://eddjmj.github.io/shots/synth-edge-scrape.jpg" width="100%" alt="Glass Bottle Granular Synth playing the Edge scrape example"></a><br>
+<b><a href="https://eddjmj.github.io/glass-synth/">🍾 Glass Bottle Granular Synth</a></b><br>
+Record a glass bottle and play it back as a cloud of tuned grains. Runs in your browser.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/EddJMJ/EddJMJ.github.io/releases/tag/scribble-notes-v1.0.0"><img src="https://eddjmj.github.io/shots/notes-window-tools.png" width="100%" alt="Scribble Notes in window mode with drawing tools"></a><br>
+<b><a href="https://github.com/EddJMJ/EddJMJ.github.io/releases/tag/scribble-notes-v1.0.0">✏️ Scribble Notes</a></b><br>
+Notes you can type and draw on, as a window, sticky note or side panel. Windows.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://eddjmj.github.io/downloads/DesktopClock.zip"><img src="https://eddjmj.github.io/shots/clock-widget.png" width="100%" alt="Desktop Clock showing the time and date over a background image"></a><br>
+<b><a href="https://eddjmj.github.io/downloads/DesktopClock.zip">🕰️ Desktop Clock</a></b><br>
+A see-through clock that sits on your wallpaper. Windows.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/EddJMJ/EddJMJ.github.io/releases/tag/raid-tracker-v1.0.0"><img src="https://eddjmj.github.io/shots/raid-tracker-example.jpg" width="100%" alt="Raid Tracker with example characters and weekly gold totals"></a><br>
+<b><a href="https://github.com/EddJMJ/EddJMJ.github.io/releases/tag/raid-tracker-v1.0.0">⚔️ Raid Tracker</a></b><br>
+로스트아크 주간 레이드 트래커. Windows.
+</td>
+</tr>
+</table>
 
 ### Writing and work
 
