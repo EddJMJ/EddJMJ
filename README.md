@@ -1,4 +1,4 @@
-<a href="https://eddjmj.github.io/"><img src="assets/banner.svg" width="100%" alt="Eddie JM J: art made from the noise machines make. A spotlight falls on a white plinth in a dark room."></a>
+<a href="https://eddjmj.github.io/portfolio/"><img src="assets/banner.svg" width="100%" alt="A TV screen of static over a cassette player on a white plinth. Eddie JM J: art made from the noise machines make. Portfolio: works, synth, paper and tools."></a>
 
 I make sound installations, digital art and small tools. My work listens to noise: the hiss, static and distortion that machines make when they fail, and what people feel standing in a room full of it, and some side project for myself
 
@@ -6,7 +6,7 @@ I make sound installations, digital art and small tools. My work listens to nois
 
 **Website:** [eddjmj.github.io](https://eddjmj.github.io/)
 
-### Work
+<a href="https://eddjmj.github.io/portfolio/"><img src="assets/ch-work.svg" width="100%" alt="Work"></a>
 
 <table>
 <tr>
@@ -23,7 +23,7 @@ Portfolio of installation, photography, digital painting and object design, 2023
 </tr>
 </table>
 
-### Things to try
+<a href="https://eddjmj.github.io/portfolio/#tools"><img src="assets/ch-tools.svg" width="100%" alt="Things to try"></a>
 
 <table>
 <tr>
@@ -52,4 +52,4 @@ A see-through clock that sits on your wallpaper. Windows.
 </tr>
 </table>
 
-<sub>Banner: one spotlight in a dark room, and static that flickers over it before it settles.</sub>
+<sub>The screen: live static over The Matter of Noise installation, the same screen that opens <a href="https://eddjmj.github.io/">eddjmj.github.io</a>.</sub>

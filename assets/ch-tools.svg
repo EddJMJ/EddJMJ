@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-label="Things to try">
+<defs>
+  <filter id="g" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".95" numOctaves="1" seed="13">
+      <animate attributeName="seed" values="13;11;2;17;8;23;5" dur=".42s" repeatCount="indefinite" calcMode="discrete"/>
+    </feTurbulence>
+    <feColorMatrix type="matrix" values="0 0 0 0 .91  0 0 0 0 .93  0 0 0 0 .94  2.6 0 0 0 -1.05"/>
+  </filter>
+  <pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#03070A" fill-opacity=".85"/></pattern>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#03070A"/><stop offset=".35" stop-color="#03070A" stop-opacity=".7"/><stop offset="1" stop-color="#03070A" stop-opacity=".1"/></linearGradient>
+  <clipPath id="screen"><rect width="1200" height="96" rx="16"/></clipPath>
+</defs>
+<style>
+  .roll{animation:roll 7s linear infinite}
+  @keyframes roll{0%{transform:translateY(-60px)}100%{transform:translateY(140px)}}
+  .tear{animation:tear 5s steps(1,end) infinite;opacity:0}
+  @keyframes tear{0%,61%,66%,100%{opacity:0}62%{opacity:.9;transform:translate(0,0)}63%{opacity:.6;transform:translate(0,140px)}64%{opacity:.9;transform:translate(0,60px)}}
+  .snow{animation:snow 9s ease-in-out infinite}
+  @keyframes snow{0%,100%{opacity:.75}45%,55%{opacity:.5}}
+  @media (prefers-reduced-motion:reduce){.roll,.tear,.snow{animation:none}.tear{opacity:0}}
+</style>
+<g clip-path="url(#screen)">
+  <rect width="1200" height="96" fill="#03070A"/>
+  <rect class="snow" width="1200" height="96" filter="url(#g)"/>
+  <rect width="1200" height="96" fill="url(#lines)"/>
+  <rect class="roll" width="1200" height="40" fill="#E7EDF0" fill-opacity=".08"/>
+  <rect width="1200" height="96" fill="url(#fade)"/>
+  <text x="40" y="62" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" fill="#E7EDF0">Things to try</text>
+</g>
+<rect x="1" y="1" width="1198" height="94" rx="16" fill="none" stroke="#E7EDF0" stroke-opacity=".14" stroke-width="2"/>
+</svg>
