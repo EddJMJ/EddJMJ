@@ -38,6 +38,6 @@ A see-through clock that sits on your wallpaper. Windows.
 ### Writing and work
 
 - **[The Matter of Noise](https://eddjmj.github.io/papers/The-Matter-of-Noise-Jaemin-Jung.pdf)**: my graduating paper on building immersive spaces from analog and digital noise (Alberta University of the Arts, 2026).
-- **[Hope Over Fear](https://eddjmj.github.io/portfolio/)**: portfolio of installation, photography, digital painting and object design, 2022–2024.
+- **[Hope Over Fear](https://eddjmj.github.io/portfolio/)**: portfolio of installation, photography, digital painting and object design, 2023–2024.
 
 <sub>Banner: clouds drift past the window, static flickers on the glass, and the waveform never stops moving.</sub>
